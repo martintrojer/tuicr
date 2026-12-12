@@ -10,6 +10,7 @@
         {
           lib,
           rustPlatform,
+          aws-lc,
           libgit2,
           oniguruma,
           pkg-config,
@@ -39,6 +40,7 @@
 
           nativeBuildInputs = [ pkg-config ];
           buildInputs = [
+            aws-lc
             libgit2
             oniguruma
             zlib
@@ -80,6 +82,7 @@
               pkgs.rustfmt
               pkgs.rust-analyzer
               pkgs.pkg-config
+              pkgs.aws-lc
               pkgs.libgit2
               pkgs.oniguruma
               pkgs.zlib
